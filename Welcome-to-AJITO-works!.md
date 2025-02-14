@@ -42,4 +42,34 @@
   * Affinity Designer, Affinity Photo
 
 
-### VSCode拡張機能
+## VSCode拡張機能
+### 汎用的
+* Japanese Language Pack for Visual Studio Code
+日本語化
+* indent-rainbow
+インデントを背景色でわかりやすく
+* Bookmarks
+特定のコードに付箋を貼る
+* GitLens
+エディタ上にコミットログが表示される
+* Git Graph
+Gitツリーを視覚的にみやすく
+* Error Lens
+エラーをハイライトして見やすくしてくれる
+* Material Icon Theme
+ファイルビューのアイコンを見やすく
+* Project Manager
+* Trailing Spaces
+行末スペースを赤くハイライト
+* GitHub Pull Requests
+GitHubのPRやIssueをVSCode上で作成
+* Code Spell Checker
+英単語のスペルをチェック
+* Edit csv
+CSVをエクセルっぽく編集することができる
+* Partial Diff
+差分比較ツール
+* Markdown All in One
+Markdownのプレビュー機能など
+* Better Comments
+コメントがハイライトされる
