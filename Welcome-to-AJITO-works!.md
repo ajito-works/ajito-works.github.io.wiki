@@ -44,32 +44,82 @@
 
 ## VSCode拡張機能
 ### 汎用的
-* Japanese Language Pack for Visual Studio Code
+#### Japanese Language Pack for Visual Studio Code
 日本語化
-* indent-rainbow
+#### indent-rainbow
 インデントを背景色でわかりやすく
-* Bookmarks
+#### Bookmarks
 特定のコードに付箋を貼る
-* GitLens
+#### GitLens
 エディタ上にコミットログが表示される
-* Git Graph
+#### Git Graph
 Gitツリーを視覚的にみやすく
-* Error Lens
+#### Error Lens
 エラーをハイライトして見やすくしてくれる
-* Material Icon Theme
+#### Material Icon Theme
 ファイルビューのアイコンを見やすく
-* Project Manager
-* Trailing Spaces
+#### Project Manager
+#### Trailing Spaces
 行末スペースを赤くハイライト
-* GitHub Pull Requests
+#### GitHub Pull Requests
 GitHubのPRやIssueをVSCode上で作成
-* Code Spell Checker
+#### Code Spell Checker
 英単語のスペルをチェック
-* Edit csv
+#### Edit csv
 CSVをエクセルっぽく編集することができる
-* Partial Diff
+#### Partial Diff
 差分比較ツール
-* Markdown All in One
+#### Markdown All in One
 Markdownのプレビュー機能など
-* Better Comments
+#### Better Comments
 コメントがハイライトされる
+
+### フロントエンド
+#### Prettier
+定番フォーマッター
+#### ESLint
+定番リンター
+#### StyleLint
+定番CSSリンター
+#### Live Server
+さっとサーバーでプレビュー
+#### Import Cost
+importするファイルのファイルサイズを表示する
+#### Tailwind CSS Intellisense
+Tailwindのクラス名補完
+#### CSS Peek
+CSSクラス名やID名でコードを検索できる
+#### ES7+ React/Redux/React-Native snippets
+JSXとか？
+#### JavaScript (ES6) code snippets
+コードスニペット（短い断片）でよく使うコードを追加できる。
+例）enf + TABキー -> export const log = () => {}
+#### IntelliSense for CSS class names in HTML
+すでにワークスペース内で定義しているクラス名を検索してサジェストする機能？
+#### Easy Sass
+Sassコンパイラ
+#### Pretty TypeScript Errors
+TSエラーを見やすく表示してくれる
+#### zenkaku
+全角スペースを目立たせる
+#### axe Accessibility Linter
+アクセシビリティを考慮したリンター
+#### Image preview
+ホバーで画像をサムネ表示
+
+### その他
+Emmet記法を使えば短いコマンド + EnterでHTML要素を生成できる
+例）ul>li*3 + Enter で👇
+```
+<ul>
+  <li></li>
+  <li></li>
+  <li></li>
+</ul>
+```
+
+### 参考サイト
+https://webdesign-trends.net/entry/13588
+https://docs.emmet.io/cheat-sheet/
+
+
