@@ -91,7 +91,7 @@ Tailwindのクラス名補完
 CSSクラス名やID名でコードを検索できる
 #### ES7+ React/Redux/React-Native snippets
 JSXとか？
-#### JavaScript (ES6) code snippets
+#### [Simple React Snippets](https://marketplace.visualstudio.com/items?itemName=burkeholland.simple-react-snippets)
 コードスニペット（短い断片）でよく使うコードを追加できる。
 例）enf + TABキー -> export const log = () => {}
 #### IntelliSense for CSS class names in HTML
